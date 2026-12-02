@@ -1,18 +1,18 @@
 {
  "track": "xsmom5g",
  "label": "모멘텀 12-1 상위5+게이트 (25차 · MDD −61% [추정])",
- "updatedAt": "2026-11-30T20:30:23.257Z",
+ "updatedAt": "2026-12-02T04:58:58.297Z",
  "inception": "2026-08-03",
  "strategyType": "xsmom",
  "dataNote": "횡단면 모멘텀(12-1) · 매월 첫 거래일 시가 리밸런스. Yahoo 일봉(비공식·총수익 보정) 근사 체결 — 실호가 대조는 2단계에서. ⚠️ 25차 백테스트 실측 최대낙폭 −61~−68% [추정] — 낙폭이 깊은 계열이다. 시뮬레이션이며 투자자문 아님.",
  "summary": {
-  "equity": 7677437,
-  "totalPct": -23.23,
-  "benchTotalPct": -17.48,
+  "equity": 8509730,
+  "totalPct": -14.9,
+  "benchTotalPct": -14.85,
   "mddPct": -45.41,
-  "trades": 4,
+  "trades": 6,
   "open": 5,
-  "winRatePct": 50
+  "winRatePct": 33.3
  },
  "openPositions": [
   {
@@ -21,21 +21,10 @@
    "qty": 1,
    "exitDate": null,
    "exitPrice": null,
-   "pnl": -401404.3331499994,
-   "pnlPct": -32.837279962483876,
+   "pnl": -213404.33314999938,
+   "pnlPct": -17.457753327827323,
    "reason": "보유중(미청산)",
    "symbol": "009150.KS"
-  },
-  {
-   "entryDate": "2026-08-03",
-   "entryPrice": 1044042.9999999998,
-   "qty": 2,
-   "exitDate": null,
-   "exitPrice": null,
-   "pnl": -714399.2128999992,
-   "pnlPct": -34.20798133264798,
-   "reason": "보유중(미청산)",
-   "symbol": "402340.KS"
   },
   {
    "entryDate": "2026-09-01",
@@ -43,32 +32,43 @@
    "qty": 12,
    "exitDate": null,
    "exitPrice": null,
-   "pnl": -139816.03940500016,
-   "pnlPct": -6.673456048633285,
+   "pnl": -19603.236655000364,
+   "pnlPct": -0.935667601405561,
    "reason": "보유중(미청산)",
    "symbol": "036930.KQ"
   },
   {
    "entryDate": "2026-11-02",
-   "entryPrice": 113012.9,
-   "qty": 16,
+   "entryPrice": 110187.85555555555,
+   "qty": 18,
    "exitDate": null,
    "exitPrice": null,
-   "pnl": -499677.63095999975,
-   "pnlPct": -27.629737985465397,
+   "pnl": -316878.90720999986,
+   "pnlPct": -15.974304412788406,
    "reason": "보유중(미청산)",
    "symbol": "319660.KQ"
   },
   {
-   "entryDate": "2026-11-02",
-   "entryPrice": 107106.99999999999,
-   "qty": 17,
+   "entryDate": "2026-12-01",
+   "entryPrice": 148147.99999999997,
+   "qty": 11,
    "exitDate": null,
    "exitPrice": null,
-   "pnl": -360792.1228499997,
-   "pnlPct": -19.811854563697846,
+   "pnl": 45427.555800000206,
+   "pnlPct": 2.7871847248940815,
    "reason": "보유중(미청산)",
-   "symbol": "095610.KQ"
+   "symbol": "031980.KQ"
+  },
+  {
+   "entryDate": "2026-12-01",
+   "entryPrice": 56055.99999999999,
+   "qty": 29,
+   "exitDate": null,
+   "exitPrice": null,
+   "pnl": 12632.15640000021,
+   "pnlPct": 0.7769485354990517,
+   "reason": "보유중(미청산)",
+   "symbol": "080220.KQ"
   }
  ],
  "trades": [
@@ -78,8 +78,8 @@
    "qty": 1,
    "exitDate": null,
    "exitPrice": null,
-   "pnl": -401404.3331499994,
-   "pnlPct": -32.837279962483876,
+   "pnl": -213404.33314999938,
+   "pnlPct": -17.457753327827323,
    "reason": "보유중(미청산)",
    "symbol": "009150.KS"
   },
@@ -87,11 +87,11 @@
    "entryDate": "2026-08-03",
    "entryPrice": 1044042.9999999998,
    "qty": 2,
-   "exitDate": null,
-   "exitPrice": null,
-   "pnl": -714399.2128999992,
-   "pnlPct": -34.20798133264798,
-   "reason": "보유중(미청산)",
+   "exitDate": "2026-12-01",
+   "exitPrice": 785214,
+   "pnl": -520562.41909999936,
+   "pnlPct": -24.926384566920728,
+   "reason": "조건 매도",
    "symbol": "402340.KS"
   },
   {
@@ -133,8 +133,8 @@
    "qty": 12,
    "exitDate": null,
    "exitPrice": null,
-   "pnl": -139816.03940500016,
-   "pnlPct": -6.673456048633285,
+   "pnl": -19603.236655000364,
+   "pnlPct": -0.935667601405561,
    "reason": "보유중(미청산)",
    "symbol": "036930.KQ"
   },
@@ -151,12 +151,12 @@
   },
   {
    "entryDate": "2026-11-02",
-   "entryPrice": 113012.9,
-   "qty": 16,
+   "entryPrice": 110187.85555555555,
+   "qty": 18,
    "exitDate": null,
    "exitPrice": null,
-   "pnl": -499677.63095999975,
-   "pnlPct": -27.629737985465397,
+   "pnl": -316878.90720999986,
+   "pnlPct": -15.974304412788406,
    "reason": "보유중(미청산)",
    "symbol": "319660.KQ"
   },
@@ -164,12 +164,34 @@
    "entryDate": "2026-11-02",
    "entryPrice": 107106.99999999999,
    "qty": 17,
+   "exitDate": "2026-12-01",
+   "exitPrice": 91308.6,
+   "pnl": -271407.12907999917,
+   "pnlPct": -14.903536491896327,
+   "reason": "조건 매도",
+   "symbol": "095610.KQ"
+  },
+  {
+   "entryDate": "2026-12-01",
+   "entryPrice": 148147.99999999997,
+   "qty": 11,
    "exitDate": null,
    "exitPrice": null,
-   "pnl": -360792.1228499997,
-   "pnlPct": -19.811854563697846,
+   "pnl": 45427.555800000206,
+   "pnlPct": 2.7871847248940815,
    "reason": "보유중(미청산)",
-   "symbol": "095610.KQ"
+   "symbol": "031980.KQ"
+  },
+  {
+   "entryDate": "2026-12-01",
+   "entryPrice": 56055.99999999999,
+   "qty": 29,
+   "exitDate": null,
+   "exitPrice": null,
+   "pnl": 12632.15640000021,
+   "pnlPct": 0.7769485354990517,
+   "reason": "보유중(미청산)",
+   "symbol": "080220.KQ"
   }
  ],
  "equity": [
@@ -239,7 +261,7 @@
   },
   {
    "date": "2026-08-26",
-   "equity": 10302707
+   "equity": 10302708
   },
   {
    "date": "2026-08-27",
@@ -492,6 +514,18 @@
   {
    "date": "2026-11-27",
    "equity": 7677437
+  },
+  {
+   "date": "2026-11-30",
+   "equity": 8229937
+  },
+  {
+   "date": "2026-12-01",
+   "equity": 8292230
+  },
+  {
+   "date": "2026-12-02",
+   "equity": 8509730
   }
  ],
  "excluded": []
