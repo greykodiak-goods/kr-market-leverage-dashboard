@@ -1,14 +1,14 @@
 {
  "track": "ma15",
  "label": "전체 80 · 진입 MA15 (도전자 — 14차)",
- "updatedAt": "2026-12-02T04:58:58.271Z",
+ "updatedAt": "2026-12-03T09:25:51.679Z",
  "inception": "2026-07-31",
  "strategyType": "spec",
  "dataNote": "Yahoo 일봉(비공식·총수익 보정) 근사 체결 — 실호가 대조는 2단계에서. 시뮬레이션이며 투자자문 아님.",
  "summary": {
-  "equity": 9358749,
-  "totalPct": -6.41,
-  "benchTotalPct": -22.45,
+  "equity": 9412599,
+  "totalPct": -5.87,
+  "benchTotalPct": -20.03,
   "mddPct": -13.51,
   "trades": 14,
   "open": 7,
@@ -520,7 +520,11 @@
   },
   {
    "date": "2026-12-02",
-   "equity": 9358749
+   "equity": 9316299
+  },
+  {
+   "date": "2026-12-03",
+   "equity": 9412599
   }
  ],
  "excluded": []
