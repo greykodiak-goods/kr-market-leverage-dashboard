@@ -1,17 +1,17 @@
 {
  "track": "kosdaq40",
  "label": "코스닥 40",
- "updatedAt": "2026-12-07T21:00:14.700Z",
+ "updatedAt": "2026-12-08T19:46:49.428Z",
  "inception": "2026-07-31",
  "strategyType": "spec",
  "dataNote": "Yahoo 일봉(비공식·총수익 보정) 근사 체결 — 실호가 대조는 2단계에서. 시뮬레이션이며 투자자문 아님.",
  "summary": {
-  "equity": 9349948,
-  "totalPct": -6.5,
-  "benchTotalPct": -24.76,
+  "equity": 9471821,
+  "totalPct": -5.28,
+  "benchTotalPct": -23.39,
   "mddPct": -8.4,
-  "trades": 5,
-  "open": 6,
+  "trades": 6,
+  "open": 5,
   "winRatePct": 0
  },
  "openPositions": [],
@@ -75,6 +75,18 @@
    "reason": "조건 매도",
    "symbol": "237690.KQ",
    "entryWeightPct": 9.807934194325098
+  },
+  {
+   "entryDate": "2026-11-27",
+   "entryPrice": 33633.6,
+   "qty": 28,
+   "exitDate": "2026-12-07",
+   "exitPrice": 30669.3,
+   "pnl": -84558.58277999994,
+   "pnlPct": -8.977618989733237,
+   "reason": "조건 매도",
+   "symbol": "178320.KQ",
+   "entryWeightPct": 9.917281616696192
   }
  ],
  "equity": [
@@ -421,6 +433,10 @@
   {
    "date": "2026-12-04",
    "equity": 9349948
+  },
+  {
+   "date": "2026-12-07",
+   "equity": 9471821
   }
  ],
  "excluded": []
