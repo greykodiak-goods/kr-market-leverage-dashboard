@@ -1,14 +1,14 @@
 {
  "track": "kosdaq40",
  "label": "코스닥 40",
- "updatedAt": "2026-12-09T22:44:57.380Z",
+ "updatedAt": "2026-12-11T00:40:05.420Z",
  "inception": "2026-07-31",
  "strategyType": "spec",
  "dataNote": "Yahoo 일봉(비공식·총수익 보정) 근사 체결 — 실호가 대조는 2단계에서. 시뮬레이션이며 투자자문 아님.",
  "summary": {
-  "equity": 9650113,
-  "totalPct": -3.5,
-  "benchTotalPct": -24.52,
+  "equity": 9557063,
+  "totalPct": -4.43,
+  "benchTotalPct": -26.34,
   "mddPct": -8.4,
   "trades": 6,
   "open": 6,
@@ -445,6 +445,14 @@
   {
    "date": "2026-12-09",
    "equity": 9650113
+  },
+  {
+   "date": "2026-12-10",
+   "equity": 9726663
+  },
+  {
+   "date": "2026-12-11",
+   "equity": 9557063
   }
  ],
  "excluded": []
