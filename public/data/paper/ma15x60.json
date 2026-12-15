@@ -1,18 +1,18 @@
 {
  "track": "ma15x60",
  "label": "전체 80 · MA15→60선·버퍼2% (17차 수익÷MDD 후보)",
- "updatedAt": "2026-12-12T00:48:34.403Z",
+ "updatedAt": "2026-12-15T04:01:58.928Z",
  "inception": "2026-08-01",
  "strategyType": "spec",
  "dataNote": "Yahoo 일봉(비공식·총수익 보정) 근사 체결 — 실호가 대조는 2단계에서. 시뮬레이션이며 투자자문 아님.",
  "summary": {
-  "equity": 9446646,
-  "totalPct": -5.53,
-  "benchTotalPct": -27.41,
+  "equity": 9508658,
+  "totalPct": -4.91,
+  "benchTotalPct": -29.37,
   "mddPct": -13.96,
-  "trades": 17,
-  "open": 5,
-  "winRatePct": 5.9
+  "trades": 18,
+  "open": 6,
+  "winRatePct": 5.6
  },
  "openPositions": [],
  "trades": [
@@ -219,6 +219,18 @@
    "reason": "조건 매도",
    "symbol": "178320.KQ",
    "entryWeightPct": 10.236506636114761
+  },
+  {
+   "entryDate": "2026-12-08",
+   "entryPrice": 97497.4,
+   "qty": 9,
+   "exitDate": "2026-12-14",
+   "exitPrice": 95204.7,
+   "pnl": -22179.711285000085,
+   "pnlPct": -2.527290736559356,
+   "reason": "조건 매도",
+   "symbol": "247540.KQ",
+   "entryWeightPct": 9.44757882304465
   }
  ],
  "equity": [
@@ -581,6 +593,14 @@
   {
    "date": "2026-12-11",
    "equity": 9446646
+  },
+  {
+   "date": "2026-12-14",
+   "equity": 9558408
+  },
+  {
+   "date": "2026-12-15",
+   "equity": 9508658
   }
  ],
  "excluded": []
