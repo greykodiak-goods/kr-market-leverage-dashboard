@@ -1,14 +1,14 @@
 {
  "track": "all80",
  "label": "전체 80 (코스피38+코스닥40)",
- "updatedAt": "2026-12-17T14:37:04.995Z",
+ "updatedAt": "2026-12-18T14:23:46.008Z",
  "inception": "2026-07-31",
  "strategyType": "spec",
  "dataNote": "Yahoo 일봉(비공식·총수익 보정) 근사 체결 — 실호가 대조는 2단계에서. 시뮬레이션이며 투자자문 아님.",
  "summary": {
-  "equity": 9472581,
-  "totalPct": -5.27,
-  "benchTotalPct": -26.18,
+  "equity": 9464681,
+  "totalPct": -5.35,
+  "benchTotalPct": -26.31,
   "mddPct": -9.69,
   "trades": 11,
   "open": 7,
@@ -529,6 +529,10 @@
   {
    "date": "2026-12-17",
    "equity": 9472581
+  },
+  {
+   "date": "2026-12-18",
+   "equity": 9464681
   }
  ],
  "excluded": []
