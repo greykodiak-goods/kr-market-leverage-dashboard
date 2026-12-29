@@ -1,14 +1,14 @@
 {
  "track": "ma15x60",
  "label": "전체 80 · MA15→60선·버퍼2% (17차 수익÷MDD 후보)",
- "updatedAt": "2026-12-28T18:10:51.772Z",
+ "updatedAt": "2026-12-29T15:57:38.091Z",
  "inception": "2026-08-01",
  "strategyType": "spec",
  "dataNote": "Yahoo 일봉(비공식·총수익 보정) 근사 체결 — 실호가 대조는 2단계에서. 시뮬레이션이며 투자자문 아님.",
  "summary": {
-  "equity": 9324252,
-  "totalPct": -6.76,
-  "benchTotalPct": -26.72,
+  "equity": 9394572,
+  "totalPct": -6.05,
+  "benchTotalPct": -25.35,
   "mddPct": -13.96,
   "trades": 22,
   "open": 8,
@@ -182,19 +182,19 @@
    "pnlPct": -1.9179554920622228,
    "reason": "조건 매도",
    "symbol": "237690.KQ",
-   "entryWeightPct": 10.111930264451297
+   "entryWeightPct": 10.111928672167323
   },
   {
    "entryDate": "2026-11-27",
    "entryPrice": 46796.74999999999,
-   "qty": 19,
+   "qty": 20,
    "exitDate": "2026-11-30",
    "exitPrice": 47502.45,
-   "pnl": 11785.727455000044,
-   "pnlPct": 1.3253236896535372,
+   "pnl": 12406.028900000034,
+   "pnlPct": 1.3253236896535359,
    "reason": "조건 매도",
    "symbol": "298380.KQ",
-   "entryWeightPct": 9.663592366650494
+   "entryWeightPct": 10.172129819758275
   },
   {
    "entryDate": "2026-11-27",
@@ -206,19 +206,19 @@
    "pnlPct": -0.379413617427907,
    "reason": "조건 매도",
    "symbol": "141080.KQ",
-   "entryWeightPct": 9.746881195158595
+   "entryWeightPct": 9.74677059942078
   },
   {
    "entryDate": "2026-11-27",
    "entryPrice": 33633.6,
-   "qty": 28,
+   "qty": 27,
    "exitDate": "2026-12-07",
    "exitPrice": 30669.3,
-   "pnl": -84558.58277999994,
-   "pnlPct": -8.977618989733237,
+   "pnl": -81538.63339500001,
+   "pnlPct": -8.977618989733244,
    "reason": "조건 매도",
    "symbol": "178320.KQ",
-   "entryWeightPct": 10.236506636114761
+   "entryWeightPct": 9.8708051227919
   },
   {
    "entryDate": "2026-12-08",
@@ -230,7 +230,7 @@
    "pnlPct": -2.527290736559356,
    "reason": "조건 매도",
    "symbol": "247540.KQ",
-   "entryWeightPct": 9.44757882304465
+   "entryWeightPct": 9.443777340666161
   },
   {
    "entryDate": "2026-12-15",
@@ -242,7 +242,7 @@
    "pnlPct": -4.198733223149501,
    "reason": "조건 매도",
    "symbol": "214370.KQ",
-   "entryWeightPct": 9.50688588683975
+   "entryWeightPct": 9.503628163001137
   },
   {
    "entryDate": "2026-12-14",
@@ -254,7 +254,7 @@
    "pnlPct": -4.873575409122892,
    "reason": "조건 매도",
    "symbol": "214150.KQ",
-   "entryWeightPct": 9.569502283072103
+   "entryWeightPct": 9.56588261236299
   },
   {
    "entryDate": "2026-12-17",
@@ -266,7 +266,7 @@
    "pnlPct": -1.0753658177053351,
    "reason": "조건 매도",
    "symbol": "095610.KQ",
-   "entryWeightPct": 9.651452331462764
+   "entryWeightPct": 9.647830505188244
   },
   {
    "entryDate": "2026-12-18",
@@ -278,7 +278,7 @@
    "pnlPct": -0.37941361742788154,
    "reason": "조건 매도",
    "symbol": "329180.KS",
-   "entryWeightPct": 8.888815862547487
+   "entryWeightPct": 8.885394214161725
   }
  ],
  "equity": [
@@ -588,95 +588,99 @@
   },
   {
    "date": "2026-11-24",
-   "equity": 9231085
+   "equity": 9231086
   },
   {
    "date": "2026-11-25",
-   "equity": 9242961
+   "equity": 9242971
   },
   {
    "date": "2026-11-26",
-   "equity": 9201930
+   "equity": 9202049
   },
   {
    "date": "2026-11-27",
-   "equity": 9428896
+   "equity": 9428635
   },
   {
    "date": "2026-11-30",
-   "equity": 9643431
+   "equity": 9641822
   },
   {
    "date": "2026-12-01",
-   "equity": 9649731
+   "equity": 9648688
   },
   {
    "date": "2026-12-02",
-   "equity": 9563331
+   "equity": 9563215
   },
   {
    "date": "2026-12-03",
-   "equity": 9620531
+   "equity": 9620229
   },
   {
    "date": "2026-12-04",
-   "equity": 9198031
+   "equity": 9202294
   },
   {
    "date": "2026-12-07",
-   "equity": 9288855
+   "equity": 9292593
   },
   {
    "date": "2026-12-08",
-   "equity": 9374446
+   "equity": 9377982
   },
   {
    "date": "2026-12-09",
-   "equity": 9408246
+   "equity": 9411789
   },
   {
    "date": "2026-12-10",
-   "equity": 9527746
+   "equity": 9531187
   },
   {
    "date": "2026-12-11",
-   "equity": 9446646
+   "equity": 9450226
   },
   {
    "date": "2026-12-14",
-   "equity": 9558408
+   "equity": 9561684
   },
   {
    "date": "2026-12-15",
-   "equity": 9621264
+   "equity": 9624625
   },
   {
    "date": "2026-12-16",
-   "equity": 9354052
+   "equity": 9357564
   },
   {
    "date": "2026-12-17",
-   "equity": 9297415
+   "equity": 9300993
   },
   {
    "date": "2026-12-18",
-   "equity": 9282208
+   "equity": 9285741
   },
   {
    "date": "2026-12-21",
-   "equity": 9287352
+   "equity": 9290964
   },
   {
    "date": "2026-12-22",
-   "equity": 9300252
+   "equity": 9303785
   },
   {
    "date": "2026-12-23",
-   "equity": 9329052
+   "equity": 9332476
   },
   {
    "date": "2026-12-24",
-   "equity": 9324252
+   "equity": 9327799
+  },
+  {
+   "date": "2026-12-28",
+   "equity": 9394572
   }
  ],
  "excluded": []

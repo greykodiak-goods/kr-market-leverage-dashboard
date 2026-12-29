@@ -1,14 +1,14 @@
 {
  "track": "ma15",
  "label": "전체 80 · 진입 MA15 (도전자 — 14차)",
- "updatedAt": "2026-12-28T18:10:51.757Z",
+ "updatedAt": "2026-12-29T15:57:38.064Z",
  "inception": "2026-07-31",
  "strategyType": "spec",
  "dataNote": "Yahoo 일봉(비공식·총수익 보정) 근사 체결 — 실호가 대조는 2단계에서. 시뮬레이션이며 투자자문 아님.",
  "summary": {
-  "equity": 9112168,
-  "totalPct": -8.88,
-  "benchTotalPct": -26.72,
+  "equity": 9178572,
+  "totalPct": -8.21,
+  "benchTotalPct": -25.35,
   "mddPct": -13.51,
   "trades": 17,
   "open": 10,
@@ -182,7 +182,7 @@
    "pnlPct": -1.9179554920622237,
    "reason": "조건 매도",
    "symbol": "237690.KQ",
-   "entryWeightPct": 9.486322175750383
+   "entryWeightPct": 9.486320799874655
   },
   {
    "entryDate": "2026-11-27",
@@ -194,7 +194,7 @@
    "pnlPct": -8.977618989733244,
    "reason": "조건 매도",
    "symbol": "178320.KQ",
-   "entryWeightPct": 10.099754428064356
+   "entryWeightPct": 10.099622395419685
   },
   {
    "entryDate": "2026-11-27",
@@ -206,7 +206,7 @@
    "pnlPct": -11.223454225109927,
    "reason": "조건 매도",
    "symbol": "141080.KQ",
-   "entryWeightPct": 9.972868879695884
+   "entryWeightPct": 9.972738490868698
   },
   {
    "entryDate": "2026-12-15",
@@ -218,7 +218,7 @@
    "pnlPct": -10.245989265542068,
    "reason": "조건 매도",
    "symbol": "214370.KQ",
-   "entryWeightPct": 9.370745092769935
+   "entryWeightPct": 9.371085492567168
   }
  ],
  "equity": [
@@ -532,95 +532,99 @@
   },
   {
    "date": "2026-11-24",
-   "equity": 9019807
+   "equity": 9019808
   },
   {
    "date": "2026-11-25",
-   "equity": 9031873
+   "equity": 9031883
   },
   {
    "date": "2026-11-26",
-   "equity": 8993444
+   "equity": 8993562
   },
   {
    "date": "2026-11-27",
-   "equity": 9216949
+   "equity": 9216706
   },
   {
    "date": "2026-11-30",
-   "equity": 9475849
+   "equity": 9475441
   },
   {
    "date": "2026-12-01",
-   "equity": 9413249
+   "equity": 9413010
   },
   {
    "date": "2026-12-02",
-   "equity": 9316299
+   "equity": 9316134
   },
   {
    "date": "2026-12-03",
-   "equity": 9412599
+   "equity": 9412450
   },
   {
    "date": "2026-12-04",
-   "equity": 8867599
+   "equity": 8867800
   },
   {
    "date": "2026-12-07",
-   "equity": 8978554
+   "equity": 8978659
   },
   {
    "date": "2026-12-08",
-   "equity": 9185995
+   "equity": 9185906
   },
   {
    "date": "2026-12-09",
-   "equity": 9163345
+   "equity": 9163264
   },
   {
    "date": "2026-12-10",
-   "equity": 9229945
+   "equity": 9229771
   },
   {
    "date": "2026-12-11",
-   "equity": 9029145
+   "equity": 9029110
   },
   {
    "date": "2026-12-14",
-   "equity": 9362872
+   "equity": 9362532
   },
   {
    "date": "2026-12-15",
-   "equity": 9396664
+   "equity": 9396419
   },
   {
    "date": "2026-12-16",
-   "equity": 9097064
+   "equity": 9096961
   },
   {
    "date": "2026-12-17",
-   "equity": 9049001
+   "equity": 9048964
   },
   {
    "date": "2026-12-18",
-   "equity": 9077652
+   "equity": 9077567
   },
   {
    "date": "2026-12-21",
-   "equity": 9185718
+   "equity": 9185710
   },
   {
    "date": "2026-12-22",
-   "equity": 9085168
+   "equity": 9085082
   },
   {
    "date": "2026-12-23",
-   "equity": 9117068
+   "equity": 9116870
   },
   {
    "date": "2026-12-24",
-   "equity": 9112168
+   "equity": 9112095
+  },
+  {
+   "date": "2026-12-28",
+   "equity": 9178572
   }
  ],
  "excluded": []
