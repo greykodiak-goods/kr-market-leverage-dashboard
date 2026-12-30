@@ -1,14 +1,14 @@
 {
  "track": "ma15x60",
  "label": "전체 80 · MA15→60선·버퍼2% (17차 수익÷MDD 후보)",
- "updatedAt": "2026-12-29T15:57:38.091Z",
+ "updatedAt": "2026-12-30T15:34:00.595Z",
  "inception": "2026-08-01",
  "strategyType": "spec",
  "dataNote": "Yahoo 일봉(비공식·총수익 보정) 근사 체결 — 실호가 대조는 2단계에서. 시뮬레이션이며 투자자문 아님.",
  "summary": {
-  "equity": 9394572,
-  "totalPct": -6.05,
-  "benchTotalPct": -25.35,
+  "equity": 9509772,
+  "totalPct": -4.9,
+  "benchTotalPct": -25.77,
   "mddPct": -13.96,
   "trades": 22,
   "open": 8,
@@ -681,6 +681,10 @@
   {
    "date": "2026-12-28",
    "equity": 9394572
+  },
+  {
+   "date": "2026-12-29",
+   "equity": 9509772
   }
  ],
  "excluded": []
